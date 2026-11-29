@@ -10,8 +10,8 @@
     {
       "name": "yoast-seo-writer",
       "source": "./",
-      "description": "Write articles optimized for Yoast SEO \u2014 one or many at once \u2014 using WriterGPT's Yoast SEO mode. Requires a paid WriterGPT plan.",
-      "version": "1.0.0"
+      "description": "Write articles optimized for Yoast SEO, one or many at once. Articles are written by WriterGPT's AI model, run by WriterGPT (writer-gpt.com), not by Claude. Requires a paid WriterGPT plan.",
+      "version": "1.0.1"
     }
   ]
 }
