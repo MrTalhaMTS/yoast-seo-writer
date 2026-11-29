@@ -1,0 +1,17 @@
+{
+  "name": "yoast-seo-writer-marketplace",
+  "owner": {
+    "name": "MrTalhaMTS"
+  },
+  "metadata": {
+    "description": "Yoast SEO Writer by MrTalhaMTS"
+  },
+  "plugins": [
+    {
+      "name": "yoast-seo-writer",
+      "source": "./",
+      "description": "Write articles optimized for Yoast SEO \u2014 one or many at once \u2014 using WriterGPT's Yoast SEO mode. Requires a paid WriterGPT plan.",
+      "version": "1.0.0"
+    }
+  ]
+}
