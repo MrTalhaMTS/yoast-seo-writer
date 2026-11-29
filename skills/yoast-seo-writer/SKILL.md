@@ -6,7 +6,7 @@ description: >
   "bulk Yoast articles", or gives one or more focus keywords and wants articles that pass
   Yoast SEO's SEO checks. Uses WriterGPT's Yoast SEO mode through the bundled WriterGPT connector.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Yoast SEO Writer
@@ -14,6 +14,9 @@ metadata:
 Write articles that follow Yoast SEO's on-page SEO checks, one at a time or in bulk, using
 WriterGPT's Yoast SEO mode. WriterGPT (https://writer-gpt.com/?ref=claude-plugin) is a paid
 service; pricing: https://writer-gpt.com/pricing?ref=claude-plugin.
+
+Tell the user once, before the first generation, that the articles are written by WriterGPT's
+AI model, run by WriterGPT (writer-gpt.com), not by Claude.
 
 ## Step 1 — Check the connection and plan
 
