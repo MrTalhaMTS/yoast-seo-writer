@@ -1,8 +1,8 @@
 {
-  "name": "yoast-seo-writer",
-  "displayName": "Yoast SEO Writer",
-  "description": "Write articles optimized for Yoast SEO, one or many at once. Articles are written by WriterGPT's AI model, run by WriterGPT (writer-gpt.com), not by Claude. Requires a paid WriterGPT plan.",
-  "version": "1.0.1",
+  "name": "mrtalhamts-yoast-seo-writer",
+  "displayName": "Yoast SEO Writer by MrTalhaMTS (Unofficial)",
+  "description": "Unofficial plugin by MrTalhaMTS, not affiliated with Yoast. Write articles optimized for Yoast SEO, one or many at once. Articles are written by WriterGPT's AI model, run by WriterGPT (writer-gpt.com), not by Claude. Requires a paid WriterGPT plan.",
+  "version": "1.0.2",
   "author": {
     "name": "MrTalhaMTS"
   },
